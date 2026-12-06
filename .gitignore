@@ -12,7 +12,6 @@ data/*
 !data/.gitkeep
 
 # Lokalne beleške i uslovi zadatka (nisu deo predaje)
-CLAUDE.md
 ZADATAK.md
 
 # OS / editor
